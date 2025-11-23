@@ -1,0 +1,26 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="clr-namespace:AvaloniaTodoApp.ViewModels"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="AvaloniaTodoApp.Views.MainView"
+             x:DataType="vm:MainViewModel">
+  <Design.DataContext>
+    <vm:MainViewModel />
+  </Design.DataContext>
+ <StackPanel Margin="20">
+    
+    <TextBlock Text="Todo List" FontSize="20"/>
+    
+    <StackPanel Orientation="Horizontal" Margin="0,10">
+      <TextBox x:Name="TaskInput" Width="200" Margin="0,0,10,0"/>
+      <Button Content="Add" Click="Button_Click"/>
+    </StackPanel>
+
+    <ListBox x:Name="TasksList" Height="250" Margin="0,10"/>
+
+    <Button Content="Clear All" Click="Button_Click_1"/>
+
+  </StackPanel>
+</UserControl>
